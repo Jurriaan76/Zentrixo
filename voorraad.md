@@ -683,3 +683,8 @@ Hieronder staan de producten die via WinningHunter zijn gevonden. De Gemini Assi
 | 03-12-2026 | Draadloze Mini Kruimeldief | Home & Living | Gescout (Scaling) | [Bekijk Pakket ↗](producten/03-12-2026_draadloze_mini_kruim.md) |
 | 04-12-2026 | Anti-Knoei Voerbak | Home & Living | Gescout (Scaling) | [Bekijk Pakket ↗](producten/04-12-2026_anti_knoei_voerbak.md) |
 | 04-12-2026 | Intelligente Nek Massager | Personal Care | Gescout (Scaling) | [Bekijk Pakket ↗](producten/04-12-2026_intelligente_nek_mas.md) |
+| 05-12-2026 | Draagbare Nekventilator Pro | Personal Care | Gescout (Scaling) | [Bekijk Pakket ↗](producten/05-12-2026_draagbare_nekventila.md) |
+| 05-12-2026 | Anti-Knoei Voerbak | Home & Living | Gescout (Scaling) | [Bekijk Pakket ↗](producten/05-12-2026_anti_knoei_voerbak.md) |
+| 05-12-2026 | Orthopedisch Traagschuim Zitkussen | Home & Living | Gescout (Scaling) | [Bekijk Pakket ↗](producten/05-12-2026_orthopedisch_traagsc.md) |
+| 05-12-2026 | Intelligente Nek Massager | Personal Care | Gescout (Scaling) | [Bekijk Pakket ↗](producten/05-12-2026_intelligente_nek_mas.md) |
+| 05-12-2026 | Draadloze Mini Kruimeldief | Home & Living | Gescout (Scaling) | [Bekijk Pakket ↗](producten/05-12-2026_draadloze_mini_kruim.md) |
