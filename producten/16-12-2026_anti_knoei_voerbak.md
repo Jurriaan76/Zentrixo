@@ -9,104 +9,103 @@ CATEGORIE: Home & Living
 
 ## 1. Webshop Productpagina
 
-### **Producttitel:**
-Zentrixo™ Anti-Spill Voerbak – Houd je vloer schoon en je hond comfortabel
+**Producttitel:** Zentrixo™ Anti-Knoei Voerbak – Geen Waterballet en Schoonste Vloeren Meer
 
-### **Korte Introductie (Above the fold):**
-Elke dag hetzelfde drama: een kletsnatte vloer, etensresten rond de bak en onnodige stress tijdens het eten. De Zentrixo™ Anti-Spill Voerbak maakt hier voorgoed een einde aan. Dankzij het slimme, gepatenteerde ontwerp met een zwevende schijf wordt morsen en schrokken onmogelijk gemaakt. Geen geknoei meer, geen natte snoeten meer. Gewoon zorgeloos genieten voor jou én je trouwe viervoeter.
-
----
-
-### **De 3 Belangrijkste Voordelen (Bullet Points):**
-* **100% Droge Vloeren:** De innovatieve zwevende schijf laat precies genoeg water door en blokkeert direct als je hond te snel drinkt of morst. Geen waterballets meer in de keuken!
-* **Gezond en Rustig Eetgedrag:** Dwingt je hond om in een rustig tempo te eten en te drinken, wat winderigheid, maagproblemen en misselijkheid na de maaltijd drastisch vermindert.
-* **Super Eenvoudig te Reinigen:** Binnen 5 tellen uit elkaar te halen en schoon te spoelen. Gemaakt van hoogwaardig, BPA-vrij materiaal dat volledig veilig is voor jouw huisdier.
+**Korte omschrijving (Intro):**
+Word jij ook gek van dat natte, vieze sopel rond de waterbak van je hond? Met de Zentrixo™ Anti-Knoei Voerbak behoort een natte vloer voorgoed tot het verleden. Dankzij de slimme zwevende schijf drinkt je hond rustig en gecontroleerd, zonder te morsen. Geen natte snorharen, geen geklieder en eindelijk een schone woonkamer.
 
 ---
 
-### **Uitgebreide Beschrijving (Product Story):**
+### **Waarom jouw hond en jij hier niet meer zonder kunnen:**
 
-**Waarom traditionele voerbakken falen**
-Als hondeneigenaar ken je het probleem: je komt thuis en stapt direct in een plas water, of je glijdt uit over een paar verdwaalde brokjes die naast de bak zijn geslagen. Niet alleen frustrerend voor jou (hallo, constante dweilen), maar het schrokkerige gedrag van je hond kan ook leiden tot gezondheidsproblemen zoals een maagtorsie of overgeven. 
-
-**De slimme revolutie in de hondenverzorging**
-De Zentrixo™ Anti-Spill Voerbak is ontworpen vanuit de natuurlijke behoefte van de hond, met oog voor het gemak van het baasje. Het geheim zit in de automatisch verstelbare, zwevende schijf. Deze beweegt mee met het waterpeil. Zodra je hond drinkt, zakt de schijf subtiel naar beneden. Morsen door wild drinken of lange hangoren wordt onmiddellijk tegengegaan.
-
-**Veiligheid en comfort op de eerste plaats**
-Gemaakt van duurzaam, milieuvriendelijk ABS-materiaal dat tegen een stootje kan. De anti-slip randen aan de onderkant zorgen ervoor dat de bak zelfs tijdens de meest enthousiaste maaltijden stevig op zijn plek blijft staan. Geen geschuif meer door de kamer!
+* **100% Anti-Knoei Technologie:** De innovatieve zwevende schijf past zich automatisch aan het waterniveau aan. Hij laat precies genoeg water door en blokkeert de rest bij te wild drinken.
+* **Geen Natte Snorharen en Spetteren:** Honden met lange oren of een natte baard houden het nu eindelijk droog. Geen natte voetsporen meer door het hele huis.
+* **Bevordert een Gezonde Gezondheid:** Dwingt je hond om langzamer te drinken. Dit voorkomt verslikken, braken na het drinken en een opgeblazen gevoel.
+* **Houdt het Water Kristalhelder:** Het slimme ontwerp houdt stof, haren en vuil tegen. Je hond drinkt de hele dag door frisser water.
+* **Eenvoudig Schoon te Maken:** In een handomdraai uit elkaar te halen en af te spoelen onder de kraan. Gemaakt van hoogwaardig, veilig en BPA-vrij materiaal.
 
 ---
 
-### **Technische Specificaties:**
-* **Materiaal:** Food-grade, BPA-vrij ABS & PP kunststof
-* **Inhoud:** 1.5 Liter (ruim voldoende voor kleine tot middelgrote honden)
-* **Kleur:** Strak wit met grijze accenten (past in elk interieur)
-* **Schoonmaak:** Handwas aanbevolen (binnen enkele seconden gereinigd)
+### **Zo Werkt Het**
+1. **Vul de bak** met vers drinkwater.
+2. **De zwevende schijf** drijft automatisch op het wateroppervlak.
+3. **Je hond drinkt** door zachtjes op de schijf te drukken. De hoeveelheid water wordt perfect gedoseerd.
+4. **Resultaat:** Geen gespetter, geen geklieder, een droge vloer en een blije hond.
 
 ---
 
-### **Reviews van Baasjes:**
-> *"Eindelijk geen handdoek meer onder de waterbak! Mijn Labradoodle dronk altijd alsof zijn leven er vanaf hing en de hele vloer dreef. Nu is het rondom de bak gewoon droog. Absolute aanrader!"* — **Sanne & Buster**
->
-> *"Mijn hond schrok altijd zijn eten naar binnen en gaf het daarna net zo hard weer terug. Sinds we de Zentrixo bak gebruiken, eet hij veel rustiger. Blij ei, blij baasje!"* — **Mark K.**
+### **Specificaties**
+* **Inhoud:** 1,5 Liter (geschikt voor kleine tot middelgrote honden en katten)
+* **Materiaal:** Duurzaam, BPA-vrij kunststof (veilig voor huisdieren)
+* **Kleur:** Strak, modern design dat in elk interieur past (Grijs/Wit)
+* **Antislip:** Voorzien van anti-slip voetjes zodat de bak niet wegglijdt.
 
 ---
 
 ## 2. Meta Ads (3 Ads)
 
-### **Ad 1: Probleem & Oplossing (Video/Carousel)**
-* **Primaire Tekst (Ad Copy):** 
-  Ben jij het ook zat om na elke slok van je hond de dweil te pakken? 🐶💦 Traditionele waterbakken zorgen voor een complete waterballet in huis. 
-  
-  Maak kennis met de Zentrixo™ Anti-Spill Voerbak. Dankzij de slimme zwevende schijf wordt morsen onmogelijk gemaakt en leert je hond automatisch rustiger te drinken. Geen natte snoeten, geen natte vloeren meer! 
-  
-  👉 Bestel vandaag nog met 15% korting en houd je huis droog en schoon.
-* **Kop (Headline):** Nooit meer een natte vloer 🏡
-* **Beschrijving (Link Description):** Ontdek de slimste anti-spill voerbak van dit moment.
+### **Ad 1: Het Probleem & De Oplossing (Video/Carousel)**
+* **Primaire Tekst (Ad Copy):**
+  Word jij ook zo moe van dat eeuwige waterballet na elke slok van je hond? 😩 Dweil je de vloer vaker dan je lief is? 
+
+  Maak kennis met de Zentrixo™ Anti-Knoei Voerbak. Onze slimme zwevende schijf stopt het gespetter direct. Geen natte snorharen meer, geen kliederen en wél een schone vloer. 
+
+  Geef je hond het comfort dat hij verdient en geef jezelf je vrije tijd terug. Bestel vandaag nog met korting! 🐾✨
+* **Kop (Headline):** Nooit meer een natte vloer na het drinken!
 * **Call-to-Action (CTA):** Shop Nu
 
 ---
 
-### **Ad 2: Emotie / Gezondheid & Rust (Afbeelding/Video van rustig etende hond)**
-* **Primaire Tekst (Ad Copy):** 
-  Schrokt jouw hond zijn eten in één adem naar binnen? 😰 Dit kan leiden tot winderigheid, misselijkheid en maagklachten. Dat wil je toch niet voor je beste vriend?
-  
-  De Zentrixo™ Anti-Spill Voerbak vertraagt het eet- en drinkgedrag op een natuurlijke, veilige manier. Goed voor de spijsvertering én rustig voor jou in huis. 
-  
-  Geef je hond het comfort dat hij verdient. Bekijk hem snel! 🐾
-* **Kop (Headline):** Stop het schrokgedrag direct! ⏱️
-* **Beschrijving (Link Description):** Gezonder eten, schonere vloer.
-* **Call-to-Action (CTA):** Bestel Nu
+### **Ad 2: De Frustratie van de Hondenbezitter (Afbeelding/UG-stijl)**
+* **Primaire Tekst (Ad Copy):**
+  "Ik was sceptisch, maar dit heeft mijn vloer gered." — Veelgehoord door onze klanten. 
+
+  Honden zijn geweldig, maar dat geklieder rond de drinkbak? Minder. De Zentrixo™ Voerbak reguleert de waterstroom automatisch. Je hond kan niet meer in één keer de hele bak leegspetteren. 
+
+  ✔ Geen natte baarden
+  ✔ Schone vloeren
+  ✔ Altijd fris water
+
+  Ontdek waarom al duizenden baasjes overstappen. Klik hieronder voor de actieprijs! 👇
+* **Kop (Headline):** De ultieme oplossing tegen een kliederende hond
+* **Call-to-Action (CTA):** Meer informatie
 
 ---
 
-### **Ad 3: Directe Social Proof / Lifestyle (UGC-achtige Foto/Video)**
-* **Primaire Tekst (Ad Copy):** 
-  *"Dit is echt de beste aankoop die ik dit jaar heb gedaan voor mijn hond."* — Aldus honderden blije hondeneigenaren! ❤️
-  
-  Geen geknoei, geen natte oren die in het water hangen, en je keuken blijft eindelijk schoon. De Zentrixo™ Anti-Spill Voerbak is een absolute gamechanger voor elk huishouden met een hond.
-  
-  Vandaag besteld = gratis verzending. Klik hieronder om de jouwe te claimen! 👇
-* **Kop (Headline):** Dé must-have voor elke hondeneigenaar ⭐
-* **Beschrijving (Link Description):** Ervaar het gemak van Zentrixo.
-* **Call-to-Action (CTA):** Meer informatie
+### **Ad 3: Gezondheid & Snelheid (Video)**
+* **Primaire Tekst (Ad Copy):**
+  Schrokt jouw hond zijn water naar binnen alsof zijn leven er vanaf hangt? (En gooit hij de helft op de grond?) 
+
+  Dat is niet alleen vervelend voor jouw vloer, maar ook gevaarlijk voor je hond. Snel drinken kan leiden tot verslikken en braken. 
+
+  De Zentrixo™ Anti-Knoei Voerbak vertraagt het drinktempo op een natuurlijke manier dankzij de zwevende schijf. Veilig, schoon en stressvrij. 💧🐶
+* **Kop (Headline):** Stop het gespetter en bescherm je hond
+* **Call-to-Action (CTA):** Bestel Direct
 
 ---
 
 ## 3. TikTok / Short-form Video Script (UGC Stijl)
 
-* **Video Lengte:** 20-30 seconden
-* **Stijl:** Authentiek, "POV", snelle montage, met een vleugje herkenbare frustratie die omslaat in opluchting.
-* **Hook (0-3s):** Baasje staat met een dweil in de hand te zuchten naar een kletsnatte vloer rondom de hondenbak. Opkomende tekst in beeld: *"Word jij HIER ook zo moe van?!"*
+**Format:** TikTok / Instagram Reel / YouTube Shorts  
+**Lengte:** 30-45 seconden  
+**Stoon/Vibe:** Herkenbaar, grappig, direct, "life-hack" achtig.  
+**Visuele stijl:** Gemaakt met een smartphone, alsof een echte hondeneigenaar het filmt in z'n eigen keuken.
 
 ---
 
-### **Scenarion & Visuele Actie:**
+**(0:00 - 0:05) HOOK (Visueel + Audio)**
+* **Visueel:** Close-up van een kletsnatte, uitgelubberde plas water op de houten vloer in de keuken. De camera zwenkt snel naar een teleurstellend kijken hondje dat net heeft gedronken.
+* **Tekst overlay (Grote letters):** POV: Je hebt een hond die denkt dat water drinken een zwembadfeestje is 💀
+* **Voice-over / Audio:** "Er is geen grotere vijand voor mijn laminaatvloer dan mijn eigen hond."
 
-| Tijd | Beeld (Visual) | Audio / Voice-over (VO) / Tekst in Scherm |
-| :--- | :--- | :--- |
-| **0:00 - 0:04** | Close-up van een enthousiaste hond die wild water drinkt en de halve keuken natspettert. Baasje rolt met de ogen. | **VO:** "Als je hond drinkt alsof er brand is... en je keuken daarna een zwembad is." |
-| **0:04 - 0:10** | Snelle cut naar de unboxing of het vullen van de Zentrixo™ Anti-Spill Voerbak met de zwevende schijf erop. | **VO:** "Stop met dweilen. Dit is de Zentrixo Anti-Spill Voerbak." |
-| **0:10 - 0:18** | De hond drinkt opnieuw uit de Zentrixo bak. De schijf beweegt mee, het water blijft netjes binnen de bak. Geen spat te bekennen! | **VO:** "Kijk dit! Die slimme zwevende schijf houdt alle spetters tegen en zorgt dat hij niet meer kan schrokken." |
-| **0:18 - 0:25** | Tevreden blik van het baasje, shot van een schone vloer, close-up van de blije hond. | **VO:** "Geen natte snoeten, geen natte vloeren. Echt een gamechanger voor in huis." |
-| **0:25 - 0:30** | End-card met product, logo en callout. | **Tekst in scherm:** "Check Zentrixo.nl – Link in bio! 🐾" |
+**(0:05 - 0:15) HET PROBLEEM**
+* **Visueel:** Eigenaar loopt met een dweil door het beeld en zucht diep. Daarna snelle cut naar een standaard waterbak waar de hond wild in roert met zijn poten/snuit.
+* **Voice-over / Audio:** "Elke keer weer dat waterballet. Natte poten door het hele huis, overal druppels... tot ik deze life-hack tegenkwam."
+
+**(0:15 - 0:28) DE OPLOSSING & DEMO**
+* **Visueel:** Overgang naar de *Zentrixo™ Anti-Knoei Voerbak*. De eigenaar vult hem met water. De hond komt aanlopen en begint te drinken. De zwevende schijf beweegt rustig mee, het water blijft netjes *binnen* de bak. Geen gespetter!
+* **Voice-over / Audio:** "Dit is de Zentrixo Anti-Knoei Voerbak. Er zit een slimme zwevende schijf in die de waterstroom reguleert. Hij kan niet meer kliederen, zijn snor blijft droog en mijn vloer blijft voor het eerst in jaren droog!"
+
+**(0:28 - 0:40) CALL TO ACTION (CTA)**
+* **Visueel:** Eigenaar lacht naar de camera, geeft de hond een aai. Tekstoverlay met website en korting.
+* **Voice-over / Audio:** "Echt waar, dit verandert je leven als hondenbezitter. Je vindt 'm op Zentrixo.nl. Link in bio!"
